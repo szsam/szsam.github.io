@@ -6,7 +6,7 @@
 # alongside the RenderCV ones (journal, date, label, details).
 cv:
   name: Mingjie Shen
-  headline: PhD Student, Electrical and Computer Engineering
+  headline: PhD Candidate in Software Security & LLM Agents, Purdue ECE
   email: shen497@purdue.edu
   location: West Lafayette, IN, USA
   website: https://szsam.github.io/
@@ -21,7 +21,7 @@ cv:
 
   sections:
     Summary:
-      - bullet: "PhD student in ECE at Purdue working on software security, static program analysis, and AI for software engineering. Built Aithos, a tool-augmented LLM-agent framework that filters 78% of SAST false positives while keeping 97.5% of true positives (RAID 2026); applied CodeQL to 258 open-source embedded projects, finding 709 defects (ISSTA 2025); wrote CodeQL queries for EDK II UEFI firmware that catch all 15 past CVEs and found 10 new vulnerabilities; currently developing an agentic technique that automatically learns program-transformation rules for EDK II and Linux. Over 100 of my patches have been [merged upstream](https://szsam.github.io/impact/) into projects including Apache NuttX, Contiki-NG, Mbed OS, RIOT, SDL, zstd, and util-linux. Seeking full-time software security or systems engineering roles in industry."
+      - bullet: "**Seeking full-time software security, systems engineering, or AI agent roles in industry (PhD expected May 2027).** Built Aithos, an LLM-agent framework that filters 78% of SAST false positives while keeping 97.5% of true positives (RAID 2026); applied CodeQL to 258 embedded projects, finding 709 defects (ISSTA 2025); wrote CodeQL queries for EDK II UEFI firmware that catch all 15 past CVEs and found 10 new vulnerabilities. 100+ patches [merged upstream](https://szsam.github.io/impact/) into EDK II, Apache NuttX, zstd, and util-linux."
 
     Education:
       - institution: Purdue University
@@ -32,8 +32,8 @@ cv:
         start_date: 2019-08
         end_date: present
         highlights:
+          - "Expected graduation: May 2027"
           - "Advisor: Prof. Aravind Machiry"
-          - "GPA: Plan-of-Study 3.87, Overall 3.58"
 
       - institution: Nanjing University
         location: Nanjing, China
@@ -43,13 +43,13 @@ cv:
         start_date: 2015-09
         end_date: 2019-06
         highlights:
-          - "GPA: 4.58/5.0 (top 4%), Major GPA: 4.66/5.0"
+          - "Overall GPA: 4.58/5.0 (top 4%), Major GPA: 4.66/5.0"
 
     Experience:
       - company: Purdue University
         position: Research Assistant
         location: West Lafayette, IN
-        start_date: 2023-01
+        start_date: 2022-07
         end_date: present
         summary: Worked with Prof. Aravind Machiry on static analysis and LLM agents for software security.
 
@@ -153,15 +153,20 @@ cv:
         publisher: Languages, Compilers, and Tools for Embedded Systems (LCTES 2023), 143–147
         releaseDate: "2023-06"
 
+    Service:
+      - bullet: "**Reviewer**, ACM Transactions on Software Engineering and Methodology (TOSEM), 2026"
+      - bullet: "**Session Chair**, [FTA 2026](https://conf.researchr.org/home/splash-issta-2026/fta-2026#the-day-at-a-glance) (SPLASH/ISSTA 2026 workshop)"
+      - bullet: "**External Reviewer**, FTA 2026"
+
     Skills:
       - label: Languages
-        details: C, C++, Python, CodeQL (QL), Bash
+        details: C, C++, Python, Bash
         name: Languages
-        keywords: C, C++, Python, CodeQL (QL), Bash
+        keywords: C, C++, Python, Bash
       - label: Tools
-        details: CodeQL, LLVM, LangChain, Claude Code, Codex, GitHub Actions
+        details: CodeQL, LLVM, LangChain, Claude Code, Codex, Git, GitHub Actions, Docker, Linux
         name: Tools
-        keywords: CodeQL, LLVM, LangChain, Claude Code, Codex, GitHub Actions
+        keywords: CodeQL, LLVM, LangChain, Claude Code, Codex, Git, GitHub Actions, Docker, Linux
       - label: Areas
         details: Static Analysis, Software Security, Vulnerability Discovery, LLM Agents, Program Transformation, UEFI Firmware, Embedded Systems
         name: Areas
